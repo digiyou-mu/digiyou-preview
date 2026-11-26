@@ -1,0 +1,23 @@
+User-agent: *
+Disallow: /thank-you/
+Disallow: /form-handler.php
+Disallow: /*?*utm_
+
+# AI crawlers are allowed so Digiyou can be referenced in AI search answers.
+# Change Allow to Disallow for any crawler you want to block.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://digiyou.in/sitemap.xml

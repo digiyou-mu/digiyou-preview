@@ -1,0 +1,19 @@
+# Digiyou
+
+> Digiyou is a digital marketing and technology agency. Founded in 2020, it helps businesses worldwide build trusted brands, grow online visibility and turn digital channels into qualified enquiries. Legal entity: MU DIGI YOU SOLUTIONS (OPC) Private Limited.
+
+## Services
+- [SEO](https://digiyou.in/services/seo/): technical, on-page, off-page, local, e-commerce and international SEO
+- [GEO & AEO](https://digiyou.in/services/geo-aeo/): visibility in Google AI Overviews, ChatGPT, Perplexity and Gemini
+- [Google Ads & Performance Marketing](https://digiyou.in/services/google-ads/)
+- [Social Media Marketing](https://digiyou.in/services/social-media-marketing/)
+- [Website Design & Development](https://digiyou.in/services/website-design-development/)
+- [Branding & Graphic Design](https://digiyou.in/services/branding-graphic-design/)
+- [Content Marketing](https://digiyou.in/services/content-marketing/)
+- [WhatsApp Business API & Automation](https://digiyou.in/services/whatsapp-business-api/)
+- [Lead Generation & Marketing Automation](https://digiyou.in/services/lead-generation-automation/)
+
+
+## Company
+- [About](https://digiyou.in/about/)
+- [Contact](https://digiyou.in/contact/)
