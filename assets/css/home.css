@@ -141,7 +141,7 @@ body.home .site-header.is-scrolled { background: rgba(7,7,8,.82); border-color: 
 .h-facts div { padding: 22px 24px; border-right: 1px solid rgba(255,255,255,.2); border-bottom: 1px solid rgba(255,255,255,.2); }
 .h-facts div:nth-child(2n) { border-right: 0; }
 .h-facts div:nth-child(n+3) { border-bottom: 0; }
-.h-facts dt { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.75); margin-bottom: 8px; }
+.h-facts dt { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: #fff; margin-bottom: 8px; }
 .h-facts dd { margin: 0; font-family: var(--display); font-stretch: 115%; font-weight: 700; font-size: 1.05rem; text-transform: uppercase; color: #fff; }
 
 /* ---------- 03 EXPERTISE ---------- */
@@ -349,3 +349,7 @@ body.home .site-footer { border-top: 1px solid var(--line-h); background: #05050
   .h-badge svg, .h-marquee__track, .h-arc { animation: none !important; }
   .h-path span { background-position: 0 0; }
 }
+
+/* Comfortable tap target for text links */
+.h-link { padding-top: 12px; }
+.h-why__k { color: #ff4057; }

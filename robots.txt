@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: /thank-you/
 Disallow: /form-handler.php
+Disallow: /_enquiries/
 Disallow: /*?*utm_
 
 # AI crawlers are allowed so Digiyou can be referenced in AI search answers.

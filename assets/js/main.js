@@ -89,6 +89,11 @@
     var country = form.querySelector('#country');
 
     var params = new URLSearchParams(location.search);
+    var errBox = params.get('error') && document.querySelector('[data-form-error="' + params.get('error') + '"]');
+    if (errBox) {
+      errBox.hidden = false; errBox.setAttribute('tabindex', '-1');
+      setTimeout(function () { errBox.scrollIntoView({ block: 'center' }); errBox.focus({ preventScroll: true }); }, 60);
+    }
     var type = params.get('type'); var svc = params.get('service');
     var msg = form.querySelector('#message');
     if (type === 'review' && msg && !msg.value) msg.value = "I'd like a free review of my website, search visibility and campaigns.";
