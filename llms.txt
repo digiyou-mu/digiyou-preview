@@ -14,6 +14,15 @@
 - [Lead Generation & Marketing Automation](https://digiyou.in/services/lead-generation-automation/)
 
 
+## Blog & Insights
+- [Local SEO Checklist: 15 Steps to Get Found by Nearby Customers](https://digiyou.in/insights/local-seo-checklist/): A practical, step-by-step checklist for showing up in map results and "near me" searches, from your Google Business Profile to reviews, location pages and tracking.
+- [WhatsApp Business App vs API: Which Does Your Business Need?](https://digiyou.in/insights/whatsapp-business-app-vs-api/): The free app and the WhatsApp Business Platform solve different problems. Here's how they differ on users, automation, broadcasts and integrations, and how to know when to switch.
+- [How Much Does a Website Cost? A Practical Guide to Budgeting](https://digiyou.in/insights/how-much-does-a-website-cost/): Why two quotes for "a website" can be worlds apart, what really drives the price, the running costs people forget, and how to brief agencies so you get comparable proposals.
+- [How to Lower Your Google Ads Cost per Qualified Lead](https://digiyou.in/insights/google-ads-cost-per-lead/): Cheap leads that never convert are expensive. A clear framework for tracking, keywords, landing pages and follow-up that brings down the cost of leads that actually turn into business.
+- [Real Estate Digital Marketing: A Playbook from Launch to Site Visit](https://digiyou.in/insights/real-estate-digital-marketing-playbook/): How property developers and brokers can plan a launch, generate enquiries from serious buyers and follow up fast enough to turn them into site visits.
+- [How to Choose a Digital Marketing Agency: 12 Questions to Ask](https://digiyou.in/insights/how-to-choose-a-digital-marketing-agency/): The questions that separate a real partner from a sales pitch: strategy, reporting, ownership of your accounts, contracts and the red flags to walk away from.
+- [SEO vs GEO vs AEO: What's the Difference and Which Do You Need?](https://digiyou.in/insights/seo-vs-geo-vs-aeo/): Search now happens in classic results, featured answers and AI assistants. How the three disciplines differ, how they overlap, and where most businesses should start.
+
 ## Company
 - [About](https://digiyou.in/about/)
 - [Contact](https://digiyou.in/contact/)

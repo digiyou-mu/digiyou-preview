@@ -83,6 +83,25 @@
     });
   });
 
+  /* Blog: preselect a topic from ?topic=seo */
+  var topic = new URLSearchParams(location.search).get('topic');
+  if (topic) {
+    var tb = document.querySelector('[data-filter="#post-grid"] button[data-cat="' + topic.replace(/[^a-z0-9-]/g, '') + '"]');
+    if (tb) tb.click();
+  }
+
+  /* Article table of contents: highlight the section being read */
+  var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.article-toc a[href^="#"]'));
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    tocLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var setActive = function (id) { tocLinks.forEach(function (a) { a.classList.toggle('is-active', a === byId[id]); }); };
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(byId).forEach(function (id) { var h = document.getElementById(id); if (h) io.observe(h); });
+  }
+
   /* Contact form: prefill from ?type= / ?service= */
   var form = document.querySelector('[data-contact-form]');
   if (form) {
