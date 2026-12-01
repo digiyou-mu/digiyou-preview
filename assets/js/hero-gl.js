@@ -35,9 +35,9 @@ async function init() {
   const core = new THREE.Group();
   world.add(core);
 
-  const RED = new THREE.Color('#da0a2b');
-  const HOT = new THREE.Color('#ff4d64');
-  const WHITE = new THREE.Color('#fff1f2');
+  const RED = new THREE.Color('#cd051e');
+  const HOT = new THREE.Color('#e8203a');
+  const WHITE = new THREE.Color('#ffffff');
 
   const vertex = /* glsl */`
     uniform float uTime, uScatter, uPixel, uSize, uWave;
@@ -129,7 +129,7 @@ async function init() {
     const c = document.createElement('canvas'); c.width = c.height = 128;
     const g = c.getContext('2d');
     const grd = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-    grd.addColorStop(0, 'rgba(255,60,85,0.55)'); grd.addColorStop(0.35, 'rgba(218,10,43,0.22)'); grd.addColorStop(1, 'rgba(218,10,43,0)');
+    grd.addColorStop(0, 'rgba(205,5,30,0.55)'); grd.addColorStop(0.35, 'rgba(205,5,30,0.22)'); grd.addColorStop(1, 'rgba(205,5,30,0)');
     g.fillStyle = grd; g.fillRect(0, 0, 128, 128);
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
   })();
