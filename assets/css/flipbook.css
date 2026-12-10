@@ -110,6 +110,18 @@ html.fb-lock, html.fb-lock body { overflow: hidden; }
 .fbp__ads img { width: 38cqw; height: auto; max-height: 100%; object-fit: contain; border-radius: 2cqw; box-shadow: 0 3cqw 6cqw -2cqw rgba(0,0,0,.3); opacity: 0; transition: opacity .5s; }
 .fbp__logo[data-src] { opacity: 0; transition: opacity .5s; }
 
+/* Brochure pages: the printed page edge to edge, so a brochure spread
+   reads as one continuous image across the book's two pages */
+.fbp--bleed { padding: 0; background: #fff; justify-content: center; }
+.fbp--bleed img { display: block; width: 100%; height: auto; max-height: 100%; object-fit: contain; opacity: 0; transition: opacity .5s; }
+.fbp--bleed img.is-loaded { opacity: 1; }
+.fbp--bleed figcaption { position: absolute; left: 6cqw; right: 6cqw; bottom: 5cqw; display: flex; justify-content: space-between; font: 500 2.4cqw/1 var(--font-body); letter-spacing: .04em; color: #8b8b92; }
+.fbp--gutter-l figcaption span { order: -1; }
+.fbp--gutter-l::after, .fbp--gutter-r::after { content: ""; position: absolute; top: 0; bottom: 0; width: 7cqw; pointer-events: none; }
+.fbp--gutter-l::after { right: 0; background: linear-gradient(to left, rgba(0,0,0,.14), transparent); }
+.fbp--gutter-r::after { left: 0; background: linear-gradient(to right, rgba(0,0,0,.14), transparent); }
+.fbp--thanks { justify-content: center; }
+
 /* Clearly marked placeholders */
 .fbp__ph { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3cqw; text-align: center; border: .5cqw dashed rgba(205,5,30,.45); border-radius: 3cqw; background: repeating-linear-gradient(135deg, rgba(11,11,12,.025) 0 2cqw, transparent 2cqw 4cqw); padding: 6cqw; }
 .fbp__ph span { padding: 1.6cqw 3.4cqw; border-radius: 999px; background: #0b0b0c; color: #fff; font: 600 2.8cqw/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; }

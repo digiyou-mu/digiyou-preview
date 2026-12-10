@@ -974,3 +974,9 @@ p { line-height: 1.7; }
   .section--surface, .section--dark { margin: 0 8px; border-radius: 26px; }
   .cta-band__inner { border-radius: 26px; }
 }
+
+/* Work page: four featured projects and three reels */
+.re-projects { grid-template-columns: repeat(4, 1fr); }
+.reel-grid { grid-template-columns: repeat(3, 1fr); max-width: 980px; }
+@media (max-width: 1000px) { .re-projects { grid-template-columns: repeat(2, 1fr); } .reel-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 700px) { .reel-grid { grid-template-columns: 1fr; max-width: 360px; } }
