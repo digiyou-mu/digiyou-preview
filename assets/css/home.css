@@ -410,3 +410,7 @@ body.home .site-footer { margin-top: clamp(40px, 6vw, 80px); }
   .h-path span { background-position: 0 0; }
   .h-btn, .h-svc__card, .h-why__card, .h-cap__row, .h-post, .h-city, .h-quote, .h-steps li { transition: none !important; }
 }
+
+/* Featured work: real client projects */
+.h-panel__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.h-panel__art--top img { object-position: top; }

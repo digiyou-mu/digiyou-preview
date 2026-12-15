@@ -35,7 +35,7 @@
 
 /* Before the library starts (or without JS): a swipeable strip of pages */
 .fb__book:not(.stf__parent) { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-.fb__book:not(.stf__parent) .fb-page { flex: none; width: min(300px, 76vw); aspect-ratio: 1 / 1.4142; scroll-snap-align: center; }
+.fb__book:not(.stf__parent) .fb-page { flex: none; width: min(300px, 76vw); aspect-ratio: var(--page-ratio, 1 / 1.4142); scroll-snap-align: center; }
 
 .fb-page { container-type: size; background: #f4f4f3; overflow: hidden; }
 .fb-page--cover { background: #0b0b0c; }
@@ -132,8 +132,8 @@ html.fb-lock, html.fb-lock body { overflow: hidden; }
 .gd-list li { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; align-items: start; padding: 26px 0; border-top: 1px solid var(--line); }
 .gd-list h3 { margin: 0; font-size: 1.3rem; transition: color .3s; }
 .gd-list p { grid-column: 1; margin: 0; color: var(--muted); font-size: .98rem; }
-.gd-list button { grid-row: 1 / span 2; grid-column: 2; align-self: center; font: 600 .88rem/1 var(--font-body); padding: 11px 16px; border-radius: 999px; border: 1px solid var(--line-dark); background: #fff; color: #0b0b0c; cursor: pointer; transition: background-color .3s, color .3s, border-color .3s, transform .35s cubic-bezier(.22,.8,.24,1); }
-.gd-list button:hover { background: #0b0b0c; color: #fff; border-color: #0b0b0c; transform: translateX(3px); }
+.gd-list li > a { grid-row: 1 / span 2; grid-column: 2; align-self: center; font: 600 .88rem/1 var(--font-body); padding: 11px 16px; border-radius: 999px; border: 1px solid var(--line-dark); background: #fff; color: #0b0b0c; text-decoration: none; transition: background-color .3s, color .3s, border-color .3s, transform .35s cubic-bezier(.22,.8,.24,1); }
+.gd-list li > a:hover { background: #0b0b0c; color: #fff; border-color: #0b0b0c; transform: translateX(3px); }
 .gd-list li:hover h3 { color: var(--accent); }
 
 .gd-steps li h3 { font-size: 1.15rem; }
@@ -153,7 +153,7 @@ html.fb-lock, html.fb-lock body { overflow: hidden; }
   .fb-cats::-webkit-scrollbar { display: none; }
   .fb-cats button { flex: none; }
   .gd-list li { grid-template-columns: 1fr; }
-  .gd-list button { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 10px; }
+  .gd-list li > a { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .gd-fan img, .fb__btn, .fbp__toc button { transition: none; }
@@ -162,3 +162,24 @@ html.fb-lock, html.fb-lock body { overflow: hidden; }
 /* Approach steps sit beside the heading, so use a 2 x 2 grid */
 .steps.gd-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 600px) { .steps.gd-steps { grid-template-columns: 1fr; } }
+
+/* Brochure shelf: pick which brochure is open */
+.fb-shelf { display: flex; gap: 14px; margin-bottom: clamp(24px, 3vw, 36px); }
+.fb-pick { flex: 1 1 0; display: flex; align-items: center; gap: 18px; padding: 14px 18px 14px 14px; text-align: left; border-radius: 20px; border: 1px solid var(--line-dark); background: transparent; color: var(--ink); cursor: pointer; font-family: var(--font-body); transition: background-color .3s, border-color .3s; }
+.fb-pick img { flex: none; width: 64px; height: 84px; object-fit: contain; }
+.fb-pick b { display: block; font: 600 1.08rem/1.2 var(--font-head); }
+.fb-pick i, .fb-pick em { display: block; margin-top: 4px; font-style: normal; font-size: .88rem; color: var(--muted); }
+.fb-pick:hover { border-color: #fff; }
+.fb-pick[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); }
+.fb-pick[aria-pressed="true"] i, .fb-pick[aria-pressed="true"] em { color: #fff; }
+.fb__bar { position: relative; }
+.fb__title { position: absolute; left: clamp(8px, 3vw, 40px); margin: 0; color: #fff; font: 600 1.05rem/1.2 var(--font-head); }
+@media (max-width: 800px) {
+  .fb__title { display: none; }
+  .fb-shelf { overflow-x: auto; margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); scrollbar-width: none; }
+  .fb-shelf::-webkit-scrollbar { display: none; }
+  .fb-pick { flex: 0 0 250px; }
+}
+/* Fine edge so dark pages stay visible on the dark stage */
+.fbp--bleed { position: relative; }
+.fbp--bleed::before { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }

@@ -1,6 +1,8 @@
 /* Digiyou — site interactions (no dependencies) */
 (function () {
   'use strict';
+
+  window.addEventListener('load', function () { setTimeout(function () { document.documentElement.classList.add('is-loaded'); }, 300); });
   var doc = document.documentElement;
   doc.classList.remove('no-js');
 
